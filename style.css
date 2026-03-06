@@ -1,0 +1,65 @@
+/* Card Body Styles */
+.card-body {
+    padding: 20px; /* Add padding inside the card */
+    background-color: #f8f9fa; /* Light background color */
+    border-radius: 5px; /* Rounded corners */
+}
+
+/* Table Styles */
+.table {
+    width: 100%; /* Full width */
+    border-collapse: collapse; /* Remove space between borders */
+}
+
+/* Table Header Styles */
+.table thead th {
+    background-color: #007bff; /* Blue background for header */
+    color: white; /* White text color */
+    padding: 10px; /* Padding for header cells */
+    text-align: left; /* Align text to the left */
+}
+
+/* Table Row Styles */
+.table tbody tr {
+    border-bottom: 1px solid #dee2e6; /* Bottom border for rows */
+}
+
+/* Table Cell Styles */
+.table tbody td {
+    padding: 10px; /* Padding for table cells */
+    vertical-align: middle; /* Center content vertically */
+}
+
+/* Hover Effect for Rows */
+.table tbody tr:hover {
+    background-color: #f1f1f1; /* Light gray background on hover */
+}
+
+/* Action Button Styles */
+.btn {
+    padding: 5px 10px; /* Padding for buttons */
+    border: none; /* Remove border */
+    border-radius: 3px; /* Rounded corners for buttons */
+    cursor: pointer; /* Pointer cursor on hover */
+}
+
+.btn-warning {
+    background-color: #ffc107; /* Yellow background for edit button */
+    color: white; /* White text color */
+}
+
+.btn-danger {
+    background-color: #dc3545; /* Red background for delete button */
+    color: white; /* White text color */
+}
+
+.btn-primary {
+    background-color: #007bff; /* Blue background for add button */
+    color: white; /* White text color */
+}
+
+/* Button Hover Effects */
+.btn:hover {
+    opacity: 0.9; /* Slightly transparent on hover */
+}
+
